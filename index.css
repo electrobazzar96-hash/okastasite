@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* theme variables */
+:root{
+  --ok_gold: #F9D65C;
+  --ok_gold2: #CFAE40;
+  --ok_bg: #070707;
+  --ok_muted: #9aa3ad;
+  --ok_accent: #00e3ff;
+}
+
+/* small helper */
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+  padding: 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(255,214,92,0.06);
+}
